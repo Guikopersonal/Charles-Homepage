@@ -1,3 +1,4 @@
+
 * {
   box-sizing: border-box;
 }
@@ -14,10 +15,10 @@ body {
   color: #3b1741;
   background: linear-gradient(
     to bottom,
-    #ff72bd 0%,
-    #ff9bd0 28%,
-    #d8f66a 72%,
-    #baff4d 100%
+    #ff72e7 0%,
+    #ff9be9 28%,
+    #6af673 72%,
+    #4dff4d 100%
   );
   background-attachment: fixed;
 }
@@ -25,7 +26,7 @@ body {
 .site-header {
   text-align: center;
   padding: 48px 20px 34px;
-  border-bottom: 5px dashed #ffec4f;
+  border-bottom: 5px dashed #000000;
   background: repeating-linear-gradient(
     135deg,
     rgba(255, 255, 255, 0.13) 0,
@@ -33,7 +34,7 @@ body {
     transparent 12px,
     transparent 24px
   );
-  text-shadow: 2px 2px 0 #fff0a6;
+  text-shadow: 2px 2px 0 #ffffff;
 }
 
 .eyebrow,
@@ -46,12 +47,12 @@ body {
 
 .site-header h1 {
   margin: 8px 0;
-  color: #fffb68;
+  color: #ffffff;
   font-size: clamp(2.5rem, 8vw, 5.5rem);
   line-height: 1.05;
   text-shadow:
     3px 3px 0 #e82c9c,
-    6px 6px 0 #6b267b;
+    6px 6px 0 #000000;
   -webkit-text-stroke: 1px #9c176d;
 }
 
